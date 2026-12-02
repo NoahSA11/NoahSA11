@@ -25,7 +25,7 @@ Practical AI for Canadian businesses, set up around the way you already work. Ca
 
 **What I built.** An AI assistant on WhatsApp, built in n8n, for a sample pet grooming business. It collects the service, date and time, is instructed to check free slots before offering any, and confirms with the customer before booking.
 
-**Result.** A working demo: a booking made from a WhatsApp chat, with no forms and no phone tag.
+**Result.** A working demo: a booking made from a WhatsApp chat, with no forms and no phone tag. [See how it's built →](https://github.com/NoahSA11/whatsapp-booking-assistant)
 
 ### 📚 The Afterschool Club
 
