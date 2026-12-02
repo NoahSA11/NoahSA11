@@ -74,6 +74,16 @@ A 3D football game in the browser, with rosters for all 32 teams rebuilt daily. 
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🃏 [Fourth & Detroit](https://noahsa11.github.io/fourth-and-detroit-/)
+A football play-calling roguelike in the browser. Read the defense, pick a play card and decide when to go for it on 4th down. Built in TypeScript with no runtime dependencies; works offline. [Source](https://github.com/NoahSA11/fourth-and-detroit-)
+
+<img width="220" alt="Fourth and Detroit game screen" src="https://raw.githubusercontent.com/NoahSA11/fourth-and-detroit-/main/docs/game.png" />
+
+</td>
+</tr>
 </table>
 
 ---
