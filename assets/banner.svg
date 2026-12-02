@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Noah Adler, Founder of Handled AI. You know your business. We'll handle the AI.">
+  <rect width="1200" height="300" rx="20" fill="#073B50"/>
+  <circle cx="1090" cy="40" r="180" fill="#127E79" opacity="0.55"/>
+  <circle cx="1010" cy="290" r="100" fill="#A1C5BF" opacity="0.22"/>
+  <rect x="72" y="42" width="72" height="8" rx="4" fill="#A1C5BF"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="70" y="132" font-size="78" font-weight="700" fill="#FFFFFF">Noah Adler</text>
+    <text x="72" y="194" font-size="44" font-weight="600" fill="#A1C5BF">Founder, Handled AI</text>
+    <text x="72" y="256" font-size="38" fill="#E7ECE8">You know your business. We'll handle the AI.</text>
+  </g>
+</svg>
